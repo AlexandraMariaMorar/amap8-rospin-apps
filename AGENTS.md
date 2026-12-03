@@ -3,7 +3,7 @@
 Workshop project (ROSPIN Space Talks): a satellite-data app that is built, tested and deployed to Azure Container Apps by GitHub Actions. The Infra repository (`*-rospin-infra`) creates the Azure resources. Keep it simple: no database, no auth, no extra services unless asked.
 
 ## What the app does
-Shows vegetation health (NDVI) of four Romanian regions from Sentinel-2 satellite data. NDVI = (NIR - Red) / (NIR + Red); above 0.6 is healthy vegetation.
+Shows vegetation health (NDVI) of five regions (four in Romania, one near Milan) from Sentinel-2 satellite data. NDVI = (NIR - Red) / (NIR + Red); above 0.6 is healthy vegetation.
 
 ## Layout
 - `backend/` FastAPI on port 8000. `app/main.py` routes, `app/ndvi.py` NDVI logic, `app/regions.py` study regions, `app/sample_ndvi.json` precomputed series (default data source), `tests/` pytest.

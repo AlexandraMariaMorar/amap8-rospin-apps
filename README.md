@@ -5,7 +5,7 @@
 ![React](https://img.shields.io/badge/React-Leaflet-61DAFB)
 ![Azure Container Apps](https://img.shields.io/badge/deploys%20to-Azure%20Container%20Apps-0078D4)
 
-See how healthy the vegetation is in four Romanian regions, from **Sentinel-2** satellite images. No account, no API key. NDVI = (NIR - Red) / (NIR + Red): above 0.6 is healthy vegetation, near 0.1 is bare soil.
+See how healthy the vegetation is in five regions (four in Romania, one near Milan), from **Sentinel-2** satellite images. No account, no API key. NDVI = (NIR - Red) / (NIR + Red): above 0.6 is healthy vegetation, near 0.1 is bare soil.
 
 ![The app: satellite map and NDVI time series](docs/app.png)
 
