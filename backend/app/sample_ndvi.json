@@ -116,5 +116,37 @@
       "ndvi": 0.393,
       "cloud_cover": 0.9
     }
+  ],
+  "milan-farmland": [
+    {
+      "date": "2026-07-31",
+      "ndvi": 0.707,
+      "cloud_cover": 0.2
+    },
+    {
+      "date": "2026-08-13",
+      "ndvi": 0.683,
+      "cloud_cover": 1.7
+    },
+    {
+      "date": "2026-09-12",
+      "ndvi": 0.474,
+      "cloud_cover": 26.6
+    },
+    {
+      "date": "2026-10-02",
+      "ndvi": 0.232,
+      "cloud_cover": 28.4
+    },
+    {
+      "date": "2026-10-27",
+      "ndvi": 0.392,
+      "cloud_cover": 1.2
+    },
+    {
+      "date": "2026-12-01",
+      "ndvi": 0.364,
+      "cloud_cover": 1.7
+    }
   ]
 }

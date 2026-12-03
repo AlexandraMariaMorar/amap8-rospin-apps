@@ -11,6 +11,8 @@ REGIONS: list[Region] = [
            bbox=(22.75, 46.45, 22.85, 46.53)),
     Region(id="danube-delta", name="Danube Delta (wetland)", land_cover="wetland",
            bbox=(29.45, 45.15, 29.55, 45.23)),
+    Region(id="milan-farmland", name="Parco Agricolo Sud Milano (farmland)", land_cover="cropland",
+           bbox=(9.00, 45.33, 9.10, 45.41)),
 ]
 
 REGIONS_BY_ID = {region.id: region for region in REGIONS}
